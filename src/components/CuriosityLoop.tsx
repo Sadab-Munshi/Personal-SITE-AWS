@@ -36,7 +36,7 @@ export default function CuriosityLoop({
           className="absolute -bottom-20 -left-16 h-48 w-48 rounded-full bg-clay/50 blur-3xl"
         />
 
-        {/* One continuous thread joins the small learning steps. */}
+        {/* A closed thread makes the learning cycle legible without adding copy. */}
         <svg
           aria-hidden
           viewBox="0 0 370 390"
@@ -44,16 +44,31 @@ export default function CuriosityLoop({
           className="pointer-events-none absolute inset-0 h-full w-full text-sage/45"
           preserveAspectRatio="none"
         >
+          <defs>
+            <marker
+              id="learning-loop-arrow"
+              viewBox="0 0 6 6"
+              refX="5"
+              refY="3"
+              markerWidth="4"
+              markerHeight="4"
+              orient="auto"
+            >
+              <path d="M0 0L6 3L0 6V0Z" fill="currentColor" />
+            </marker>
+          </defs>
           <path
-            d="M288 55C337 70 341 117 305 135C264 156 286 205 325 210C357 214 351 272 309 280C267 288 275 329 309 350"
+            d="M310 56C350 56 350 160 310 205C270 250 270 350 310 350C350 350 350 250 310 205C270 160 270 56 310 56Z"
             stroke="currentColor"
             strokeWidth="1.25"
             strokeLinecap="round"
+            strokeLinejoin="round"
             strokeDasharray="2 7"
+            markerEnd="url(#learning-loop-arrow)"
           />
-          <circle cx="288" cy="55" r="4" fill="currentColor" />
-          <circle cx="325" cy="210" r="3" fill="currentColor" />
-          <circle cx="309" cy="350" r="4" fill="currentColor" />
+          <circle cx="310" cy="56" r="4" fill="currentColor" />
+          <circle cx="310" cy="205" r="3" fill="currentColor" />
+          <circle cx="310" cy="350" r="4" fill="currentColor" />
         </svg>
 
         <div className="relative flex h-full min-h-[304px] flex-col">
