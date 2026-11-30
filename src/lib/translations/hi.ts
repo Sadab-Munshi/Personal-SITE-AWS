@@ -17,7 +17,6 @@ export const hi: Translations = {
     site: "साइट",
     writing: "लेखन",
     connect: "जुड़ें",
-    watching: "देख रहा हूँ",
     rights: "सर्वाधिकार सुरक्षित।",
   },
 
@@ -35,6 +34,13 @@ export const hi: Translations = {
     readMore: "और पढ़ें →",
     notesLabel: "उस खोज के नोट्स",
     tagline: "करके सीखना",
+    curiosity: {
+      label: "सीखने का एक छोटा चक्र",
+      kicker: "सीखने का एक छोटा चक्र",
+      prompt: "नई चीज़ें मुझे जिज्ञासु बनाती हैं।",
+      steps: ["समझता हूँ कि यह कैसे काम करती है", "खुद आज़माता हूँ", "एक छोटा रूप बनाता हूँ"],
+      closing: "फिर अगला सवाल आता है।",
+    },
     signature: "Sadab Munshi",
     moods: [
       "ऐसी चीज़ समझने की कोशिश कर रहा हूँ जो पहले कभी नहीं छुई। यही अच्छी बात है।",
@@ -58,11 +64,7 @@ export const hi: Translations = {
       "वित्तीय सिस्टम वास्तव में अंदर से कैसे काम करते हैं यह समझने की कोशिश।",
       "जो सीखता हूँ उसके बारे में लिख रहा हूँ, जो हिस्से योजना के अनुसार नहीं गए उन्हें भी।",
     ],
-    watchingLink: "/watching",
-    watchingLinkLabel: "मैं क्या देख रहा हूँ →",
     closingLine: "जहाँ जिज्ञासा हो वहाँ से शुरू करें।",
-    closingProjects: "परियोजनाएं",
-    closingBlog: "ब्लॉग",
   },
 
   blog: {
@@ -89,45 +91,6 @@ export const hi: Translations = {
         description: "कुछ दिलचस्प बन रहा है। जुड़े रहें।",
         tags: ["TBD"],
         muted: true,
-      },
-    ],
-  },
-
-  watching: {
-    title: "देख रहा हूँ",
-    description: "फ़िल्में और शो।",
-    intro:
-      "मैं ज़्यादा नहीं देखता, लेकिन जब देखता हूँ — ऐसी चीज़ें पसंद करता हूँ जो सोचने पर मजबूर करें या कुछ महसूस कराएं। कोई खास genre नहीं — बस अच्छी कहानी।",
-    lastUpdated: "आखिरी अपडेट:",
-    recommendation: "कोई सुझाव है?",
-    recommendationLink: "बताएं",
-    sections: [
-      {
-        category: "हाल में देखा",
-        items: [
-          { title: "The Social Network", year: "2010", note: "एक क्लासिक। कुछ बनाने की इच्छा जगाता है।" },
-        ],
-      },
-      {
-        category: "अभी देख रहा हूँ",
-        items: [
-          { title: "Severance", year: "2022–", note: "वर्क-लाइफ बैलेंस को चरम पर ले जाना।" },
-        ],
-      },
-      {
-        category: "देखना चाहता हूँ",
-        items: [
-          { title: "Dune: Part Two", year: "2024", note: "सुना है अद्भुत है।" },
-          { title: "The Bear", year: "2022–", note: "सब recommend कर रहे हैं।" },
-        ],
-      },
-      {
-        category: "सर्वकालीन पसंदीदा",
-        items: [
-          { title: "Good Will Hunting", year: "1997", note: "यह तुम्हारी गलती नहीं है।" },
-          { title: "The Prestige", year: "2006", note: "Nolan अपने सर्वश्रेष्ठ पर।" },
-          { title: "Whiplash", year: "2014", note: "जुनून और उत्कृष्टता।" },
-        ],
       },
     ],
   },

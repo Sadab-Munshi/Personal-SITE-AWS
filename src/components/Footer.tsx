@@ -8,7 +8,7 @@ import Logo from "./Logo";
 
 type FooterColKey = "Site" | "Writing" | "Connect";
 type NavLinkLabel =
-  | "Home" | "About" | "Projects" | "Blog" | "Watching"
+  | "Home" | "About" | "Projects" | "Blog"
   | "Contact" | "GitHub" | "Twitter" | "LinkedIn";
 
 export default function Footer() {
@@ -30,7 +30,6 @@ export default function Footer() {
       About: t.nav.about,
       Projects: t.nav.projects,
       Blog: t.nav.blog,
-      Watching: t.watching.title,
       Contact: t.nav.contact,
       GitHub: "GitHub",
       Twitter: "Twitter",

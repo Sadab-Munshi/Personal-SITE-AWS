@@ -16,7 +16,6 @@ export type Translations = {
     site: string;
     writing: string;
     connect: string;
-    watching: string;
     rights: string;
   };
 
@@ -32,6 +31,13 @@ export type Translations = {
     readMore: string;
     notesLabel: string;
     tagline: string;
+    curiosity: {
+      label: string;
+      kicker: string;
+      prompt: string;
+      steps: string[];
+      closing: string;
+    };
     signature: string;
     moods: string[];
   };
@@ -43,11 +49,7 @@ export type Translations = {
     nowTitle: string;
     nowSubtitle: string;
     nowDoing: string[];
-    watchingLink: string;
-    watchingLinkLabel: string;
     closingLine: string;
-    closingProjects: string;
-    closingBlog: string;
   };
 
   blog: {
@@ -67,19 +69,6 @@ export type Translations = {
       tags: string[];
       href?: string;
       muted?: boolean;
-    }>;
-  };
-
-  watching: {
-    title: string;
-    description: string;
-    intro: string;
-    lastUpdated: string;
-    recommendation: string;
-    recommendationLink: string;
-    sections: Array<{
-      category: string;
-      items: Array<{ title: string; year: string; note: string }>;
     }>;
   };
 

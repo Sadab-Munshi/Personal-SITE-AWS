@@ -1,8 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CheckCircle, EnvelopeSimple, PaperPlaneTilt } from "@phosphor-icons/react";
-import { site } from "@/lib/site";
+import { CheckCircle, PaperPlaneTilt } from "@phosphor-icons/react";
 import { useLanguage } from "@/context/LanguageContext";
 
 type Status = "idle" | "submitting" | "success" | "error";
@@ -52,12 +51,14 @@ export default function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center gap-4 py-12 text-center">
-        <CheckCircle size={44} weight="light" className="text-terracotta-deep" />
+      <div role="status" className="flex flex-col items-start gap-4 py-7 sm:py-10">
+        <span className="grid h-11 w-11 place-items-center rounded-full bg-success-soft text-success">
+          <CheckCircle size={24} weight="bold" aria-hidden />
+        </span>
         <p className="font-serif text-display-sm text-forest">
           {t.contact.successTitle}
         </p>
-        <p className="max-w-prose text-body-md text-forest-soft">{feedback}</p>
+        <p className="max-w-prose text-body-md leading-[1.7] text-forest">{feedback}</p>
       </div>
     );
   }
@@ -65,38 +66,45 @@ export default function ContactForm() {
   return (
     <>
       {status === "error" && feedback && (
-        <div className="mb-6 rounded-lg border border-error/30 bg-error-soft px-5 py-3.5 text-body-sm text-error-deep">
+        <div
+          role="alert"
+          className="mb-6 rounded-lg border border-error/30 bg-error-soft px-5 py-3.5 text-body-sm text-error-deep"
+        >
           {feedback}
         </div>
       )}
 
-      <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-5">
-        <div className="flex flex-col gap-2">
-          <label htmlFor="name" className="text-body-sm font-semibold text-forest">
-            {t.contact.nameLabel}
-          </label>
-          <input
-            id="name"
-            name="name"
-            type="text"
-            placeholder={t.contact.namePlaceholder}
-            required
-            className="field h-14"
-          />
-        </div>
+      <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-6">
+        <div className="grid gap-5 sm:grid-cols-2">
+          <div className="flex flex-col gap-2">
+            <label htmlFor="name" className="text-body-sm font-semibold text-forest">
+              {t.contact.nameLabel}
+            </label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autoComplete="name"
+              placeholder={t.contact.namePlaceholder}
+              required
+              className="field h-12"
+            />
+          </div>
 
-        <div className="flex flex-col gap-2">
-          <label htmlFor="email" className="text-body-sm font-semibold text-forest">
-            {t.contact.emailLabel}
-          </label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            placeholder={t.contact.emailPlaceholder}
-            required
-            className="field h-14"
-          />
+          <div className="flex flex-col gap-2">
+            <label htmlFor="email" className="text-body-sm font-semibold text-forest">
+              {t.contact.emailLabel}
+            </label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autoComplete="email"
+              placeholder={t.contact.emailPlaceholder}
+              required
+              className="field h-12"
+            />
+          </div>
         </div>
 
         <div className="flex flex-col gap-2">
@@ -109,14 +117,14 @@ export default function ContactForm() {
             placeholder={t.contact.messagePlaceholder}
             required
             rows={6}
-            className="field resize-y py-4"
+            className="field min-h-[168px] resize-y py-4"
           />
         </div>
 
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="btn-primary mt-2 h-14 w-full justify-between pl-6 disabled:cursor-not-allowed disabled:opacity-65"
+          className="btn-primary mt-1 w-full justify-between disabled:cursor-not-allowed disabled:opacity-65 sm:w-auto sm:min-w-[190px]"
         >
           {status === "submitting" ? t.contact.sending : t.contact.send}
           <span className="btn-ico" aria-hidden>
@@ -124,23 +132,6 @@ export default function ContactForm() {
           </span>
         </button>
       </form>
-
-      <div className="my-8 flex items-center gap-4 font-mono text-caption uppercase tracking-[0.14em] text-forest-mute">
-        <span className="h-px flex-1 bg-stone" />
-        <span>{t.contact.orLabel}</span>
-        <span className="h-px flex-1 bg-stone" />
-      </div>
-
-      <div className="flex justify-center">
-        <a
-          href={`mailto:${site.email}`}
-          className="link-quiet"
-          aria-label={t.contact.emailDirect}
-        >
-          <EnvelopeSimple size={16} weight="regular" aria-hidden />
-          {t.contact.emailDirect}
-        </a>
-      </div>
     </>
   );
 }

@@ -17,7 +17,6 @@ export const bn: Translations = {
     site: "সাইট",
     writing: "লেখা",
     connect: "সংযোগ",
-    watching: "দেখছি",
     rights: "সর্বস্বত্ব সংরক্ষিত।",
   },
 
@@ -35,6 +34,13 @@ export const bn: Translations = {
     readMore: "আরও পড়ুন →",
     notesLabel: "সেই অনুসন্ধানের নোট",
     tagline: "করে শেখা",
+    curiosity: {
+      label: "শেখার একটি ছোট চক্র",
+      kicker: "শেখার একটি ছোট চক্র",
+      prompt: "নতুন কিছু আমাকে কৌতূহলী করে।",
+      steps: ["কীভাবে কাজ করে তা শিখি", "নিজে চেষ্টা করি", "ছোট একটি সংস্করণ বানাই"],
+      closing: "তারপর পরের প্রশ্নটি আসে।",
+    },
     signature: "Sadab Munshi",
     moods: [
       "এমন কিছু বোঝার চেষ্টা করছি যা কখনো স্পর্শ করিনি। এটাই ভালো দিক।",
@@ -58,11 +64,7 @@ export const bn: Translations = {
       "আর্থিক সিস্টেম আসলে কীভাবে কাজ করে তা বোঝার চেষ্টা।",
       "যা শিখছি তা লিখছি, পরিকল্পনামতো না হওয়া অংশসহ।",
     ],
-    watchingLink: "/watching",
-    watchingLinkLabel: "আমি কী দেখছি তা দেখুন →",
     closingLine: "যেখানে কৌতূহল সেখানে শুরু করুন।",
-    closingProjects: "প্রকল্প",
-    closingBlog: "ব্লগ",
   },
 
   blog: {
@@ -89,45 +91,6 @@ export const bn: Translations = {
         description: "মজার কিছু তৈরি হচ্ছে। অপেক্ষায় থাকুন।",
         tags: ["TBD"],
         muted: true,
-      },
-    ],
-  },
-
-  watching: {
-    title: "দেখছি",
-    description: "সিনেমা ও সিরিজ।",
-    intro:
-      "আমি বেশি দেখি না, কিন্তু যখন দেখি — ভাবায় বা অনুভব করায় এমন কিছু দেখতে পছন্দ করি। কোনো বিশেষ ধরন নয় — শুধু ভালো গল্প বলা।",
-    lastUpdated: "সর্বশেষ আপডেট:",
-    recommendation: "কোনো সুপারিশ আছে?",
-    recommendationLink: "জানান",
-    sections: [
-      {
-        category: "সম্প্রতি দেখা",
-        items: [
-          { title: "The Social Network", year: "2010", note: "একটি ক্লাসিক। কিছু তৈরি করতে ইচ্ছা করায়।" },
-        ],
-      },
-      {
-        category: "এখন দেখছি",
-        items: [
-          { title: "Severance", year: "2022–", note: "কাজ-জীবন ভারসাম্য চরম পর্যায়ে নেওয়া।" },
-        ],
-      },
-      {
-        category: "দেখতে চাই",
-        items: [
-          { title: "Dune: Part Two", year: "2024", note: "শুনেছি অসাধারণ।" },
-          { title: "The Bear", year: "2022–", note: "সবাই সুপারিশ করছে।" },
-        ],
-      },
-      {
-        category: "সর্বকালের পছন্দের",
-        items: [
-          { title: "Good Will Hunting", year: "1997", note: "এটা তোমার দোষ না।" },
-          { title: "The Prestige", year: "2006", note: "Nolan তাঁর সেরায়।" },
-          { title: "Whiplash", year: "2014", note: "আবেশ এবং উৎকর্ষতা।" },
-        ],
       },
     ],
   },
