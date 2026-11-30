@@ -36,7 +36,7 @@ export default function CuriosityLoop({
           className="absolute -bottom-20 -left-16 h-48 w-48 rounded-full bg-clay/50 blur-3xl"
         />
 
-        {/* A closed thread makes the learning cycle legible without adding copy. */}
+        {/* One animated thread keeps circling: a loop, not an infinity symbol. */}
         <svg
           aria-hidden
           viewBox="0 0 370 390"
@@ -44,31 +44,24 @@ export default function CuriosityLoop({
           className="pointer-events-none absolute inset-0 h-full w-full text-sage/45"
           preserveAspectRatio="none"
         >
-          <defs>
-            <marker
-              id="learning-loop-arrow"
-              viewBox="0 0 6 6"
-              refX="5"
-              refY="3"
-              markerWidth="4"
-              markerHeight="4"
-              orient="auto"
-            >
-              <path d="M0 0L6 3L0 6V0Z" fill="currentColor" />
-            </marker>
-          </defs>
           <path
-            d="M310 56C350 56 350 160 310 205C270 250 270 350 310 350C350 350 350 250 310 205C270 160 270 56 310 56Z"
+            d="M310 56C342 56 356 122 356 203C356 284 342 350 310 350C278 350 264 284 264 203C264 122 278 56 310 56Z"
             stroke="currentColor"
-            strokeWidth="1.25"
+            strokeWidth="1"
+            strokeOpacity="0.24"
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeDasharray="2 7"
-            markerEnd="url(#learning-loop-arrow)"
           />
-          <circle cx="310" cy="56" r="4" fill="currentColor" />
-          <circle cx="310" cy="205" r="3" fill="currentColor" />
-          <circle cx="310" cy="350" r="4" fill="currentColor" />
+          <path
+            className="curiosity-loop-path"
+            pathLength="1"
+            d="M310 56C342 56 356 122 356 203C356 284 342 350 310 350C278 350 264 284 264 203C264 122 278 56 310 56Z"
+            stroke="currentColor"
+            strokeWidth="1.3"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeDasharray="0.025 0.065"
+          />
         </svg>
 
         <div className="relative flex h-full min-h-[304px] flex-col">
