@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Leaf } from "@phosphor-icons/react";
+import CuriosityLoop from "@/components/CuriosityLoop";
 import MeshHero from "@/components/MeshHero";
 import Reveal from "@/components/Reveal";
 import { formatDateLong } from "@/lib/utils";
@@ -10,7 +11,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import type { BlogPostMeta } from "@/lib/posts";
 
 export default function HomeContent({ posts }: { posts: BlogPostMeta[] }) {
-  const { t } = useLanguage();
+  const { t, resolved } = useLanguage();
   const mood = t.home.moods[new Date().getDate() % t.home.moods.length];
 
   const [heroLine1, heroLine2] = t.home.heroTitle.split("\n");
@@ -25,14 +26,22 @@ export default function HomeContent({ posts }: { posts: BlogPostMeta[] }) {
           <div className="flex max-w-2xl flex-col items-start gap-7">
             <span className="inline-flex items-center gap-2 rounded-full border border-stone bg-paper/70 px-4 py-1.5 backdrop-blur-sm">
               <Leaf size={14} weight="light" className="text-terracotta-deep" />
-              <span className="eyebrow">{t.home.tagline}</span>
+              <span
+                className={
+                  resolved === "en"
+                    ? "eyebrow"
+                    : "font-sans text-caption font-semibold leading-normal tracking-[0.03em] text-forest-mute"
+                }
+              >
+                {t.home.tagline}
+              </span>
             </span>
 
             <h1 className="headline-serif text-4xl leading-[1.08] md:text-7xl md:leading-[1.06]">
               {heroLine1}
               <br />
-              {/* pb-1 reserves descender clearance for the italic glyph */}
-              <span className="italic-accent inline-block pb-1">{heroLine2}</span>
+              {/* Keep the second line italic, but use the same ink as the first. */}
+              <span className="inline-block pb-1 text-forest italic">{heroLine2}</span>
             </h1>
 
             <p className="max-w-xl text-body-md text-forest-soft md:text-body-lg">
@@ -53,20 +62,9 @@ export default function HomeContent({ posts }: { posts: BlogPostMeta[] }) {
             </div>
           </div>
 
-          {/* Right: arched portrait in a double-bezel tray (the arch motif) */}
-          <Reveal delay={150} className="mx-auto w-full max-w-[300px] sm:max-w-sm lg:justify-self-end">
-            <div className="arch-top rotate-[-1.5deg] bg-forest/[0.05] p-2.5 ring-1 ring-forest/[0.07] shadow-medium md:rotate-[-2deg]">
-              <div className="arch-top relative aspect-[4/5] overflow-hidden bg-clay-soft">
-                <Image
-                  src="/assets/images/sadab-portrait.jpg"
-                  alt={t.home.signature}
-                  fill
-                  priority
-                  sizes="(max-width: 768px) 100vw, 384px"
-                  className="object-cover transition-transform duration-700 ease-spring hover:scale-[1.03]"
-                />
-              </div>
-            </div>
+          {/* Right: a quiet learning loop, not a personal portrait or showcase. */}
+          <Reveal delay={150} className="mx-auto w-full max-w-[370px] lg:justify-self-end">
+            <CuriosityLoop copy={t.home.curiosity} locale={resolved} />
           </Reveal>
         </div>
       </MeshHero>

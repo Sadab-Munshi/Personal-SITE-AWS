@@ -35,6 +35,13 @@ export const en: Translations = {
     readMore: "Read more →",
     notesLabel: "notes from that exploration",
     tagline: "Learning by doing",
+    curiosity: {
+      label: "A small learning loop",
+      kicker: "A small learning loop",
+      prompt: "New things make me curious.",
+      steps: ["Learn how it works", "Try it for myself", "Make a small version"],
+      closing: "Then the next question appears.",
+    },
     signature: "Sadab Munshi",
     moods: [
       "Currently trying to understand something I've never touched before. That's the good part.",

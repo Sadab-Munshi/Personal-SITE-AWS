@@ -32,6 +32,13 @@ export type Translations = {
     readMore: string;
     notesLabel: string;
     tagline: string;
+    curiosity: {
+      label: string;
+      kicker: string;
+      prompt: string;
+      steps: string[];
+      closing: string;
+    };
     signature: string;
     moods: string[];
   };
