@@ -40,10 +40,7 @@ export const footerNav = [
   },
   {
     label: "Writing",
-    links: [
-      { href: "/blog", label: "Blog" },
-      { href: "/watching", label: "Watching" },
-    ],
+    links: [{ href: "/blog", label: "Blog" }],
   },
   {
     label: "Connect",

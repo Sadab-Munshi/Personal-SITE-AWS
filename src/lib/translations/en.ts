@@ -17,7 +17,6 @@ export const en: Translations = {
     site: "Site",
     writing: "Writing",
     connect: "Connect",
-    watching: "Watching",
     rights: "All rights reserved.",
   },
 
@@ -65,11 +64,7 @@ export const en: Translations = {
       "Trying to understand how financial systems actually work underneath.",
       "Writing about what I learn, including the parts that didn't go as planned.",
     ],
-    watchingLink: "/watching",
-    watchingLinkLabel: "See what I'm watching →",
     closingLine: "Start wherever you're curious.",
-    closingProjects: "Projects",
-    closingBlog: "Blog",
   },
 
   blog: {
@@ -96,45 +91,6 @@ export const en: Translations = {
         description: "Something interesting is in the works. Stay tuned.",
         tags: ["TBD"],
         muted: true,
-      },
-    ],
-  },
-
-  watching: {
-    title: "Watching",
-    description: "Movies and shows.",
-    intro:
-      "I do not watch a lot, but when I do, I prefer things that make me think or feel something. No particular genre — just good storytelling.",
-    lastUpdated: "Last updated:",
-    recommendation: "Have a recommendation?",
-    recommendationLink: "Let me know",
-    sections: [
-      {
-        category: "Recently Watched",
-        items: [
-          { title: "The Social Network", year: "2010", note: "A classic. Makes you want to build something." },
-        ],
-      },
-      {
-        category: "Currently Watching",
-        items: [
-          { title: "Severance", year: "2022–", note: "Work-life balance taken to the extreme." },
-        ],
-      },
-      {
-        category: "Want to Watch",
-        items: [
-          { title: "Dune: Part Two", year: "2024", note: "Heard it is incredible." },
-          { title: "The Bear", year: "2022–", note: "Everyone keeps recommending this." },
-        ],
-      },
-      {
-        category: "All-Time Favorites",
-        items: [
-          { title: "Good Will Hunting", year: "1997", note: "It is not your fault." },
-          { title: "The Prestige", year: "2006", note: "Nolan at his best." },
-          { title: "Whiplash", year: "2014", note: "Obsession and excellence." },
-        ],
       },
     ],
   },

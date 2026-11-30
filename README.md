@@ -17,7 +17,7 @@ language switching, a Resend-powered contact form, SEO metadata, and analytics.
 
 ## Features
 
-- Responsive portfolio with home, about, projects, blog, watching, and contact pages
+- Responsive portfolio with home, about, projects, blog, and contact pages
 - File-based MDX blog with static post routes, cover images, reading time, and a newest-post badge
 - English, Bengali, and Hindi UI with browser-language detection and a persisted language preference
 - Contact form with server-side validation and Resend email delivery
@@ -71,7 +71,7 @@ domain for `CONTACT_FROM`.
 content/
 └── blog/                     # MDX blog posts
 public/
-├── assets/images/            # Logo, favicons, portrait, about-page artwork
+├── assets/images/            # Logo, favicons, and portraits
 ├── images/blog/              # Blog cover images
 ├── manifest.json             # Web app manifest
 └── favicon.ico
@@ -84,7 +84,6 @@ src/
 │   │   └── page.tsx          # Blog index
 │   ├── contact/              # Contact page and form
 │   ├── projects/             # Projects page and cards
-│   ├── watching/             # Watching list
 │   ├── globals.css           # Base styles and shared component classes
 │   ├── layout.tsx            # Root layout, fonts, metadata, JSON-LD
 │   ├── page.tsx              # Home page
@@ -186,8 +185,8 @@ crashing. Setup instructions and the full variable reference are in
 - The root layout adds a `Person` JSON-LD block.
 - Blog posts add `Article` JSON-LD and article-specific Open Graph metadata.
 - `src/app/sitemap.ts` generates `sitemap.xml` for static pages and blog posts.
-- `src/app/robots.ts` allows the public site and excludes `/contact`,
-  `/watching`, and `/api/`.
+- `src/app/robots.ts` allows public pages and excludes `/api/`; the contact
+  page declares its own `noindex` metadata.
 - Vercel Analytics is included in the root layout.
 - PostHog initializes on the client when `NEXT_PUBLIC_POSTHOG_KEY` is set.
 
