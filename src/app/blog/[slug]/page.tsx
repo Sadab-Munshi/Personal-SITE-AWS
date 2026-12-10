@@ -7,14 +7,19 @@ import { formatDate } from "@/lib/utils";
 import { site } from "@/lib/site";
 import MdxContent from "@/components/MdxContent";
 
-type Params = { params: { slug: string } };
+/**
+ * Next.js 15: dynamic route `params` (and `searchParams`) are async — the
+ * plain-object form was removed in 16, so we await them everywhere.
+ */
+type Params = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
 }
 
-export function generateMetadata({ params }: Params): Metadata {
-  const post = getPostBySlug(params.slug);
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { slug } = await params;
+  const post = getPostBySlug(slug);
   if (!post) return { title: "Not Found" };
 
   const url = `${site.url}/blog/${post.slug}`;
@@ -47,8 +52,9 @@ export function generateMetadata({ params }: Params): Metadata {
   };
 }
 
-export default function BlogPostPage({ params }: Params) {
-  const post = getPostBySlug(params.slug);
+export default async function BlogPostPage({ params }: Params) {
+  const { slug } = await params;
+  const post = getPostBySlug(slug);
   if (!post) notFound();
 
   const articleUrl = `${site.url}/blog/${post.slug}`;

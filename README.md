@@ -6,8 +6,8 @@ language switching, a Resend-powered contact form, SEO metadata, and analytics.
 
 ## Tech stack
 
-- **Next.js 14** — App Router, React Server Components, static generation
-- **React 18** and **TypeScript**
+- **Next.js 15** (15.5.x) — App Router, React Server Components, static generation
+- **React 19** and **TypeScript**
 - **Tailwind CSS 3** — design tokens and shared component classes
 - **MDX** — `next-mdx-remote/rsc` with `gray-matter` frontmatter
 - **Phosphor Icons**
@@ -27,7 +27,7 @@ language switching, a Resend-powered contact form, SEO metadata, and analytics.
 
 ## Getting started
 
-Requires **Node.js 18.17+** and npm.
+Requires **Node.js 18.18+** (Node 20+ recommended) and npm.
 
 ```bash
 npm ci
@@ -213,6 +213,25 @@ npm run build
 Import the repository at [vercel.com/new](https://vercel.com/new), add the
 environment variables above, and deploy. Set the production domain and update
 `site.url` in `src/lib/site.ts` if it changes.
+
+### AWS Amplify (Gen 3 adapter)
+
+The app targets Next.js 15.5.x, which `@aws-amplifygen3/adapter-nextjs` builds
+through its OpenNext compatibility path (Next.js 14.2–16.1). Requirements:
+
+- `next.config.mjs` must **not** use `output: 'export'`; the adapter needs the
+  standard server runtime plus generated prerender/ISR output (the adapter
+  turns on standalone mode itself).
+- Amplify builds with Node.js 22+ to match the adapter's `engines` field.
+- Run the adapter build command from the app root:
+
+```bash
+npx @aws-amplifygen3/adapter-nextjs build
+```
+
+It emits `.amplify/deployment-manifest.json`, `.amplify/static/`, and
+`.amplify/compute/`. Those directories are generated output and are ignored by
+Git.
 
 ---
 
