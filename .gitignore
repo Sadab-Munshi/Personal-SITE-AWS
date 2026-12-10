@@ -10,6 +10,11 @@
 # production
 /build
 
+# AWS Amplify / OpenNext adapter output
+/.amplify/
+/.amplify-hosting/
+/.open-next/
+
 # misc
 .DS_Store
 *.pem
