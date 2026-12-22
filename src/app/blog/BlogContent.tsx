@@ -31,7 +31,7 @@ export default function BlogContent({ posts }: { posts: BlogPostMeta[] }) {
           </div>
         </div>
       ) : (
-        <div className="mt-12 grid gap-6 md:mt-16 md:grid-cols-2">
+        <div className="mt-10 grid gap-4 md:mt-16 md:grid-cols-2 md:gap-6">
           {/* Featured: newest post, full-width horizontal */}
           <Reveal className="md:col-span-2">
             <Link
@@ -53,7 +53,7 @@ export default function BlogContent({ posts }: { posts: BlogPostMeta[] }) {
                     />
                   </div>
                 )}
-                <div className="flex flex-col gap-4 p-6 md:p-10">
+                <div className="flex flex-col gap-2.5 p-4 md:gap-4 md:p-10">
                   <div className="flex items-center gap-3">
                     <span className="font-mono text-caption uppercase tracking-[0.14em] text-forest-mute">
                       {formatDate(featured.date)}
@@ -64,13 +64,13 @@ export default function BlogContent({ posts }: { posts: BlogPostMeta[] }) {
                       </span>
                     )}
                   </div>
-                  <h2 className="font-serif text-display-sm text-forest md:text-display-md">
+                  <h2 className="font-serif text-[20px] leading-snug text-forest md:text-display-md">
                     {featured.title}
                   </h2>
-                  <p className="max-w-prose text-body-md text-forest-soft">
+                  <p className="line-clamp-2 max-w-prose text-body-sm text-forest-soft md:line-clamp-none md:text-body-md">
                     {featured.excerpt}
                   </p>
-                  <span className="mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-forest transition-colors duration-300 group-hover:text-terracotta">
+                  <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-semibold text-forest transition-colors duration-300 group-hover:text-terracotta md:pt-4">
                     {t.home.readMore}
                   </span>
                 </div>
@@ -100,15 +100,17 @@ export default function BlogContent({ posts }: { posts: BlogPostMeta[] }) {
                     </div>
                   )}
 
-                  <div className="flex flex-1 flex-col gap-3 p-6 md:p-8">
+                  <div className="flex flex-1 flex-col gap-2 p-4 md:gap-3 md:p-8">
                     <span className="font-mono text-caption uppercase tracking-[0.14em] text-forest-mute">
                       {formatDate(post.date)}
                     </span>
-                    <h2 className="font-serif text-display-sm text-forest">
+                    <h2 className="font-serif text-[19px] leading-snug text-forest md:text-display-sm">
                       {post.title}
                     </h2>
-                    <p className="text-body-sm text-forest-soft">{post.excerpt}</p>
-                    <span className="mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-forest transition-colors duration-300 group-hover:text-terracotta">
+                    <p className="line-clamp-2 text-body-sm text-forest-soft md:line-clamp-none">
+                      {post.excerpt}
+                    </p>
+                    <span className="mt-auto inline-flex items-center gap-2 pt-2 text-sm font-semibold text-forest transition-colors duration-300 group-hover:text-terracotta md:pt-4">
                       {t.home.readMore}
                     </span>
                   </div>

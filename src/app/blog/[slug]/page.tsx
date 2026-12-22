@@ -92,11 +92,11 @@ export default async function BlogPostPage({ params }: Params) {
             ← All writing
           </Link>
 
-          <header className="mt-8 flex flex-col gap-5 border-b border-stone pb-10">
+          <header className="mt-6 flex flex-col gap-3 border-b border-stone pb-6 md:mt-8 md:gap-5 md:pb-10">
             <p className="font-mono text-caption uppercase tracking-[0.14em] text-forest-mute">
               {formatDate(post.date)} · {post.readingTime}
             </p>
-            <h1 className="headline-serif text-4xl leading-[1.1] md:text-6xl md:leading-[1.08]">
+            <h1 className="headline-serif text-[28px] leading-[1.15] md:text-6xl md:leading-[1.08]">
               {post.title}
             </h1>
           </header>
@@ -104,7 +104,7 @@ export default async function BlogPostPage({ params }: Params) {
 
         {/* Cover image — double-bezel, full width */}
         {post.coverImage && (
-          <div className="shell mt-14">
+          <div className="shell mt-8 md:mt-14">
             <div className="panel overflow-hidden">
               <div className="relative aspect-[16/8.2] w-full overflow-hidden">
                 <Image
@@ -122,7 +122,7 @@ export default async function BlogPostPage({ params }: Params) {
         )}
 
         {/* Body — centered, readable column width */}
-        <div className="mx-auto mt-14 max-w-2xl">
+        <div className="mx-auto mt-8 max-w-2xl md:mt-14">
           <MdxContent source={post.content} />
 
           <hr className="my-16 border-0 border-t border-stone" />
