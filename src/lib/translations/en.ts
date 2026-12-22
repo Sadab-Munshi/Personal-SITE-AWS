@@ -84,7 +84,7 @@ export const en: Translations = {
         description:
           "A Personal Finance Management System that automatically categorizes spending and forecasts future expenses. Built to help me understand where my money actually goes.",
         tags: ["Next.js", "Node.js", "TypeScript"],
-        href: "https://app.sadabmunshi.online",
+        href: "https://app.sadabmunshi.me",
       },
       {
         name: "Next Project",

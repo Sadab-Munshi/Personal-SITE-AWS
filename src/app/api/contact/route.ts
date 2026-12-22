@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
  * Required environment variables (see .env.example):
  *   RESEND_API_KEY   – your Resend API key
  *   CONTACT_TO       – inbox that receives messages (defaults to site.email)
- *   CONTACT_FROM     – verified sender, e.g. "Website <noreply@sadabmunshi.online>"
+ *   CONTACT_FROM     – verified sender, e.g. "Website <noreply@sadabmunshi.me>"
  */
 
 const TO_EMAIL = process.env.CONTACT_TO || site.email;

@@ -84,7 +84,7 @@ export const bn: Translations = {
         description:
           "একটি ব্যক্তিগত অর্থ ব্যবস্থাপনা সিস্টেম যা স্বয়ংক্রিয়ভাবে ব্যয় শ্রেণিবদ্ধ করে এবং ভবিষ্যৎ ব্যয় পূর্বানুমান করে।",
         tags: ["Next.js", "Node.js", "TypeScript"],
-        href: "https://app.sadabmunshi.online",
+        href: "https://app.sadabmunshi.me",
       },
       {
         name: "পরবর্তী প্রকল্প",

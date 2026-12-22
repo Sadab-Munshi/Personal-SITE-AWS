@@ -84,7 +84,7 @@ export const hi: Translations = {
         description:
           "एक व्यक्तिगत वित्त प्रबंधन सिस्टम जो स्वचालित रूप से खर्चों को वर्गीकृत करता है और भविष्य के खर्चों का अनुमान लगाता है।",
         tags: ["Next.js", "Node.js", "TypeScript"],
-        href: "https://app.sadabmunshi.online",
+        href: "https://app.sadabmunshi.me",
       },
       {
         name: "अगली परियोजना",

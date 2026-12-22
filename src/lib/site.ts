@@ -10,7 +10,7 @@ export const site = {
     "Personal space of Sadab Munshi. Exploring ideas, building useful things, and sharing what I learn along the way.",
   url: "https://www.sadabmunshi.me",
   author: "Sadab Munshi",
-  email: "contact@sadabmunshi.online",
+  email: "contact@sadabmunshi.me",
   resumeFile: "/resume/Sadab-Munshi-Resume.pdf",
   twitterHandle: "@SadabMunshi",
   social: {
