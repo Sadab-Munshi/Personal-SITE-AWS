@@ -203,6 +203,13 @@
   filter: blur(0);
 }
 
+/* Keep the blog compact on phones while leaving desktop and browser zoom intact. */
+@media (max-width: 767px) {
+  .blog-page {
+    zoom: 0.86;
+  }
+}
+
 /* ============================================================
    Long-form prose (blog posts) — botanical editorial
    ============================================================ */
