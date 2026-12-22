@@ -76,7 +76,7 @@ export default async function BlogPostPage({ params }: Params) {
   };
 
   return (
-    <div className="container-page pb-24 pt-28 md:pb-32 md:pt-36">
+    <div className="blog-page container-page pb-24 pt-28 md:pb-32 md:pt-36">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}

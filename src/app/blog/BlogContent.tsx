@@ -14,7 +14,7 @@ export default function BlogContent({ posts }: { posts: BlogPostMeta[] }) {
   const [featured, ...rest] = posts;
 
   return (
-    <div className="container-page pb-24 pt-28 md:pb-32 md:pt-36">
+    <div className="blog-page container-page pb-24 pt-28 md:pb-32 md:pt-36">
       <PageHeader title={t.blog.title} description={t.blog.description} />
 
       {posts.length === 0 ? (
